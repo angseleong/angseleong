@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="86" viewBox="0 0 900 86">
+<defs>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.5" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="redtone"><feColorMatrix type="matrix" values=".6 .6 .3 0 .06  .12 .12 .06 0 0  .1 .1 .05 0 0  0 0 0 1 0"/></filter>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000"/></pattern>
+<radialGradient id="vig"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient>
+</defs>
+<style>
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes flicker{0%,18%,22%,26%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.35}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0}to{opacity:1}}
+@keyframes drift{0%{opacity:0;transform:translate(0,0)}15%{opacity:.9}100%{opacity:0;transform:translate(24px,-140px)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes cd{0%{opacity:1}10%,100%{opacity:0}}
+@keyframes eyes{0%,90%,100%{opacity:1}93%,97%{opacity:.1}}
+.blink{animation:blink 1.1s step-end infinite}
+.flicker{animation:flicker 5s infinite}
+.rise{animation:rise .7s cubic-bezier(.2,1.3,.4,1) both}
+.pop{animation:pop .3s both}
+.ash{animation:drift linear infinite}
+.grow{transform-box:fill-box;transform-origin:left;animation:grow 1.6s cubic-bezier(.2,.9,.3,1) both}
+.cd{opacity:0;animation:cd 10s step-end infinite}
+.eyes{animation:eyes 4s infinite}
+</style>
+<rect width="900" height="86" fill="#070000"/>
+<rect class="ash" x="851" y="30" width="3" height="3" fill="#7a0a0a" style="animation-duration:11.3s;animation-delay:-0.5s"/><rect class="ash" x="688" y="80" width="2" height="2" fill="#ff6a55" style="animation-duration:8.2s;animation-delay:-0.3s"/><rect class="ash" x="831" y="45" width="2" height="2" fill="#7a0a0a" style="animation-duration:12.4s;animation-delay:-7.0s"/><rect class="ash" x="207" y="53" width="2" height="2" fill="#f6e2dc" style="animation-duration:10.8s;animation-delay:-11.0s"/><rect class="ash" x="105" y="66" width="2" height="2" fill="#7a0a0a" style="animation-duration:11.6s;animation-delay:-5.8s"/><rect class="ash" x="783" y="45" width="2" height="2" fill="#ff6a55" style="animation-duration:6.7s;animation-delay:-0.6s"/><rect class="ash" x="857" y="66" width="2" height="2" fill="#7a0a0a" style="animation-duration:12.5s;animation-delay:-11.8s"/><rect class="ash" x="599" y="84" width="3" height="3" fill="#ff2020" style="animation-duration:10.4s;animation-delay:-3.2s"/><rect class="ash" x="321" y="65" width="2" height="2" fill="#f6e2dc" style="animation-duration:6.8s;animation-delay:-6.5s"/><rect class="ash" x="547" y="45" width="3" height="3" fill="#ff2020" style="animation-duration:10.3s;animation-delay:-3.5s"/><rect class="ash" x="210" y="68" width="3" height="3" fill="#7a0a0a" style="animation-duration:7.6s;animation-delay:-7.8s"/>
+<g filter="url(#glow)"><rect x="40" y="36" width="128" height="3" fill="#ff2020"/><rect x="40" y="43" width="128" height="1" fill="#7a0a0a"/><rect x="732" y="36" width="128" height="3" fill="#ff2020"/><rect x="732" y="43" width="128" height="1" fill="#7a0a0a"/></g><g class="flicker" filter="url(#glow)"><path d="M192 26h16v4h-16zM212 26h20v4h-20zM240 26h12v4h-12zM264 26h12v4h-12zM284 26h20v4h-20zM340 26h4v4h-4zM388 26h4v4h-4zM476 26h16v4h-16zM500 26h4v4h-4zM528 26h12v4h-12zM552 26h12v4h-12zM572 26h4v4h-4zM588 26h4v4h-4zM620 26h16v4h-16zM644 26h16v4h-16zM672 26h12v4h-12zM692 26h16v4h-16zM188 30h4v4h-4zM220 30h4v4h-4zM236 30h4v4h-4zM252 30h4v4h-4zM260 30h4v4h-4zM276 30h4v4h-4zM284 30h4v4h-4zM336 30h8v4h-8zM384 30h8v4h-8zM432 30h8v4h-8zM476 30h4v4h-4zM492 30h4v4h-4zM500 30h4v4h-4zM524 30h4v4h-4zM540 30h4v4h-4zM548 30h4v4h-4zM564 30h4v4h-4zM572 30h4v4h-4zM584 30h4v4h-4zM620 30h4v4h-4zM636 30h4v4h-4zM644 30h4v4h-4zM660 30h4v4h-4zM668 30h4v4h-4zM684 30h4v4h-4zM692 30h4v4h-4zM708 30h4v4h-4zM188 34h4v4h-4zM220 34h4v4h-4zM236 34h4v4h-4zM252 34h4v4h-4zM260 34h4v4h-4zM284 34h4v4h-4zM340 34h4v4h-4zM388 34h4v4h-4zM432 34h8v4h-8zM476 34h4v4h-4zM492 34h4v4h-4zM500 34h4v4h-4zM524 34h4v4h-4zM540 34h4v4h-4zM548 34h4v4h-4zM572 34h4v4h-4zM580 34h4v4h-4zM620 34h4v4h-4zM636 34h4v4h-4zM644 34h4v4h-4zM660 34h4v4h-4zM668 34h4v4h-4zM684 34h4v4h-4zM692 34h4v4h-4zM708 34h4v4h-4zM192 38h12v4h-12zM220 38h4v4h-4zM236 38h20v4h-20zM260 38h4v4h-4zM268 38h12v4h-12zM284 38h16v4h-16zM340 38h4v4h-4zM356 38h20v4h-20zM388 38h4v4h-4zM476 38h16v4h-16zM500 38h4v4h-4zM524 38h4v4h-4zM540 38h4v4h-4zM548 38h4v4h-4zM572 38h8v4h-8zM620 38h4v4h-4zM636 38h4v4h-4zM644 38h16v4h-16zM668 38h4v4h-4zM684 38h4v4h-4zM692 38h16v4h-16zM204 42h4v4h-4zM220 42h4v4h-4zM236 42h4v4h-4zM252 42h4v4h-4zM260 42h4v4h-4zM276 42h4v4h-4zM284 42h4v4h-4zM340 42h4v4h-4zM388 42h4v4h-4zM432 42h8v4h-8zM476 42h4v4h-4zM492 42h4v4h-4zM500 42h4v4h-4zM524 42h4v4h-4zM540 42h4v4h-4zM548 42h4v4h-4zM572 42h4v4h-4zM580 42h4v4h-4zM620 42h4v4h-4zM636 42h4v4h-4zM644 42h4v4h-4zM652 42h4v4h-4zM668 42h4v4h-4zM684 42h4v4h-4zM692 42h4v4h-4zM204 46h4v4h-4zM220 46h4v4h-4zM236 46h4v4h-4zM252 46h4v4h-4zM260 46h4v4h-4zM276 46h4v4h-4zM284 46h4v4h-4zM340 46h4v4h-4zM388 46h4v4h-4zM432 46h8v4h-8zM476 46h4v4h-4zM492 46h4v4h-4zM500 46h4v4h-4zM524 46h4v4h-4zM540 46h4v4h-4zM548 46h4v4h-4zM564 46h4v4h-4zM572 46h4v4h-4zM584 46h4v4h-4zM620 46h4v4h-4zM636 46h4v4h-4zM644 46h4v4h-4zM656 46h4v4h-4zM668 46h4v4h-4zM684 46h4v4h-4zM692 46h4v4h-4zM188 50h16v4h-16zM220 50h4v4h-4zM236 50h4v4h-4zM252 50h4v4h-4zM264 50h16v4h-16zM284 50h20v4h-20zM336 50h12v4h-12zM384 50h12v4h-12zM476 50h16v4h-16zM500 50h20v4h-20zM528 50h12v4h-12zM552 50h12v4h-12zM572 50h4v4h-4zM588 50h4v4h-4zM620 50h16v4h-16zM644 50h4v4h-4zM660 50h4v4h-4zM672 50h12v4h-12zM692 50h4v4h-4z" fill="#ff2020"/></g>
+
+<rect width="900" height="86" fill="url(#scan)" opacity=".25"/><rect width="900" height="86" fill="url(#vig)"/><rect width="900" height="3" fill="#ff2020" opacity=".08"><animate attributeName="y" from="-3" to="86" dur="7s" repeatCount="indefinite"/></rect><path d="M8 4h884v4h-884zM8 78h884v4h-884zM4 8h4v70h-4zM892 8h4v70h-4z" fill="#ff2020" filter="url(#glow)"/><rect x="14" y="14" width="872" height="58" fill="none" stroke="#7a0a0a" stroke-width="2"/>
+</svg>
