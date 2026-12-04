@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-angseleong.vercel.app"><img src="./profile/player.svg" width="100%" alt="Player 1: Axeleon, web dev / cysec"/></a>
+  <a href="https://axeleon.space"><img src="./profile/player.svg" width="100%" alt="Player 1: Axeleon, web dev / cysec"/></a>
   <img src="./profile/inventory.svg" width="100%" alt="Inventory: tech stack"/>
   <a href="https://github.com/angseleong?tab=repositories"><img src="./profile/highscores.svg" width="100%" alt="High scores: pinned repos ranked by my commits"/></a>
 </p>
