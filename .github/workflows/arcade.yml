@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v6
 
       - name: Generate contribution games
-        uses: abozanona/pacman-contribution-graph@v5.0.0
+        uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1 # main, first commit with tetris
         with:
           github_user_name: ${{ github.repository_owner }}
           games: "tetris"
